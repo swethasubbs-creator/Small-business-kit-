@@ -4,6 +4,8 @@ Free, open source tools for the jobs small businesses put off. No account, no fe
 
 **[Open Small Business Kit](https://swethasubbs-creator.github.io/small-business-kit/)**
 
+[Watch the 1-minute video](assets/video/launch-55s.mp4) (MP4, 1.6 MB, no speech; every line is on screen). It also plays on the home page.
+
 | Tool | What it does |
 | --- | --- |
 | [Get Paid](https://github.com/Swethasubbs-creator/get-paid) | Invoices and quotes in any currency, a what's-owed view, and late payment reminders that go from friendly to firm. |

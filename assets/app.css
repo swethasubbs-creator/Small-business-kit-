@@ -19,6 +19,14 @@
 .hub-tool li + li { margin-top: var(--kit-space-1); }
 .hub-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--kit-space-4); margin: 0; font-size: var(--kit-text-sm); }
 
+.hub-video { display: grid; grid-template-columns: minmax(0, 18rem) 1fr; gap: var(--kit-space-6); align-items: center; }
+.hub-video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 12px; background: #0f6b5f; }
+.hub-video-text h2 { font-size: var(--kit-text-xl); margin: 0 0 var(--kit-space-3); }
+.hub-video-text p { margin: 0 0 var(--kit-space-3); color: var(--kit-text-muted); line-height: 1.5; }
+.hub-video details summary { cursor: pointer; font-weight: 600; }
+.hub-video details ul { margin: var(--kit-space-2) 0 0; padding-left: 1.1rem; color: var(--kit-text-muted); }
+.hub-video details li + li { margin-top: var(--kit-space-1); }
+
 .hub-promise h2, .hub-faq h2, .hub-install h2 { font-size: var(--kit-text-xl); margin: 0 0 var(--kit-space-4); }
 .hub-install h2 { font-size: var(--kit-text-lg); }
 .hub-promise-list {
@@ -37,6 +45,8 @@
 .hub-faq details p { margin: var(--kit-space-2) 0 0; color: var(--kit-text-muted); }
 
 @media (max-width: 40rem) {
+  .hub-video { grid-template-columns: 1fr; }
+  .hub-video-frame { max-width: 16rem; margin: 0 auto; }
   .hub-tool { grid-template-columns: 1fr; }
   .hub-tool img { width: 44px; height: 44px; }
 }

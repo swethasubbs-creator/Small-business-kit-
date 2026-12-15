@@ -54,6 +54,25 @@ test('every local file the page loads exists', () => {
   for (const r of refs) assert.ok(fs.existsSync(path.join(ROOT, r)), r);
 });
 
+test('the launch video is light: it loads only when played, never plays by itself, and has a poster and a description', () => {
+  const video = html.match(/<video[^>]*>/)[0];
+  assert.match(video, /\bcontrols\b/);
+  assert.match(video, /preload="none"/);
+  assert.doesNotMatch(video, /autoplay/);
+  assert.match(video, /aria-describedby="videoAbout"/);
+  assert.ok(html.includes('id="videoAbout"'));
+  const poster = video.match(/poster="([^"]+)"/)[1];
+  assert.ok(fs.existsSync(path.join(ROOT, poster)), poster);
+  const file = path.join(ROOT, 'assets/video/launch-55s.mp4');
+  assert.ok(fs.statSync(file).size < 3 * 1024 * 1024, 'the video stays under 3 MB');
+});
+
+test('the offline cache leaves videos alone', () => {
+  const sw = read('sw.js');
+  assert.doesNotMatch(sw, /\.mp4'/, 'no video in the offline file list');
+  assert.match(sw, /range/);
+});
+
 test('the install button shows only when the browser offers to install', { skip: !JSDOM && 'run npm install to enable' }, async () => {
   const dom = await JSDOM.fromFile(path.join(ROOT, 'index.html'), { runScripts: 'dangerously', resources: 'usable' });
   await new Promise((resolve) => dom.window.addEventListener('load', resolve));

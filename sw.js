@@ -1,7 +1,7 @@
 /* Offline support: keep a copy of the home page so it opens without a connection.
  * Each tool has its own offline copy. Bump VERSION whenever a file below changes.
  * Part of Small Business Kit. MIT License. */
-const VERSION = 'small-business-kit-v1.0.0';
+const VERSION = 'small-business-kit-v1.0.1';
 const FILES = [
   './',
   './index.html',
@@ -33,6 +33,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // Videos stream in pieces and aren't kept offline; let the browser fetch them directly.
+  if (req.headers.has('range') || /\.(mp4|webm|vtt)$/i.test(new URL(req.url).pathname)) return;
   event.respondWith(
     fetch(req)
       .then((res) => {
