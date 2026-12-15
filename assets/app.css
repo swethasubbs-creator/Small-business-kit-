@@ -1,0 +1,42 @@
+/* Small Business Kit home page. Shared styles are in kit.css. MIT License. */
+
+.hub { display: grid; gap: var(--kit-space-6); }
+
+.hub-hero { max-width: 46rem; padding-top: var(--kit-space-4); }
+.hub-hero h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 var(--kit-space-3); }
+.hub-lede { font-size: var(--kit-text-lg); color: var(--kit-text-muted); margin: 0 0 var(--kit-space-4); line-height: 1.45; }
+.hub-actions { display: flex; flex-wrap: wrap; gap: var(--kit-space-3); margin: 0; }
+
+.hub-tools { display: grid; gap: var(--kit-space-4); grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.hub-tools .kit-card + .kit-card { margin-top: 0; }
+.hub-tool { display: grid; grid-template-columns: 56px 1fr; gap: var(--kit-space-4); align-items: start; }
+.hub-tool img { border-radius: 12px; }
+.hub-tool h3 { margin: 0 0 var(--kit-space-1); font-size: var(--kit-text-lg); }
+.hub-tool h3 a { color: inherit; text-decoration: none; }
+.hub-tool h3 a:hover { text-decoration: underline; }
+.hub-tool-line { margin: 0 0 var(--kit-space-3); font-weight: 600; }
+.hub-tool ul { margin: 0 0 var(--kit-space-4); padding-left: 1.1rem; color: var(--kit-text-muted); }
+.hub-tool li + li { margin-top: var(--kit-space-1); }
+.hub-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--kit-space-4); margin: 0; font-size: var(--kit-text-sm); }
+
+.hub-promise h2, .hub-faq h2, .hub-install h2 { font-size: var(--kit-text-xl); margin: 0 0 var(--kit-space-4); }
+.hub-install h2 { font-size: var(--kit-text-lg); }
+.hub-promise-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: var(--kit-space-4); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+.hub-promise-list li { padding-left: var(--kit-space-4); border-left: 3px solid var(--kit-accent); }
+.hub-promise-list strong { display: block; margin-bottom: var(--kit-space-1); }
+
+.hub-install ul { margin: 0; padding-left: 1.1rem; }
+.hub-install li + li { margin-top: var(--kit-space-2); }
+
+.hub-faq { max-width: 46rem; }
+.hub-faq details { border-bottom: 1px solid var(--kit-border); padding: var(--kit-space-3) 0; }
+.hub-faq summary { cursor: pointer; font-weight: 600; }
+.hub-faq details p { margin: var(--kit-space-2) 0 0; color: var(--kit-text-muted); }
+
+@media (max-width: 40rem) {
+  .hub-tool { grid-template-columns: 1fr; }
+  .hub-tool img { width: 44px; height: 44px; }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Small Business Kit",
+  "short_name": "SB Kit",
+  "description": "Free, open source tools for small businesses: invoices and late payment reminders, safe AI use, and review replies. No sign-up.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#0f6b5f",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Get Paid", "url": "https://swethasubbs-creator.github.io/get-paid/" },
+    { "name": "AI Safe-Use Kit", "url": "https://swethasubbs-creator.github.io/ai-safe-use-kit/" },
+    { "name": "Review Reply Helper", "url": "https://swethasubbs-creator.github.io/review-reply-helper/" }
+  ]
+}
