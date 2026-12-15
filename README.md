@@ -12,6 +12,10 @@ Free, open source tools for the jobs small businesses put off. No account, no fe
 
 This repo is the home page that ties them together. Each tool lives in its own repo and works on its own.
 
+## Who it's for
+
+Owners and small teams anywhere who want a few good tools without another subscription: freelancers, trades, shops, cafes, studios and offices. It's also for the people who advise them, like small business centres, bookkeepers and mentors, who can share the tools freely.
+
 ## The promise
 
 - **No sign-up.** Open it and start.
@@ -25,6 +29,24 @@ The one exception to "nothing leaves your device": Get Paid and Review Reply Hel
 ## "Made with Small Business Kit"
 
 Get Paid adds a small "Made with Small Business Kit" line to the bottom of invoices, and Review Reply Helper adds one to the counter card. It's how other owners find the tools. Both have an off switch, and the choice is saved.
+
+## Common questions
+
+**Why separate tools and not one app?** Each one does one job well, can be used on its own, and can be shared with a single link. The home page ties them together and installs like an app.
+
+**Is any of it paid?** No. Everything is free and MIT licensed. There's no paid tier.
+
+**Where's my data?** In the browser on the device you used. No tool has a server or an account, so nobody else, including the maker, can see it.
+
+**Can I host my own copy?** Yes. Fork a repo and turn on GitHub Pages, as described below.
+
+## Roadmap
+
+New tools come from the problems owners raise most. Ideas being looked at, not promises:
+
+- **Scam Check:** paste a suspicious invoice, email or text and get the warning signs in plain words.
+- **Cash Runway:** a simple view of how many weeks of cash you have and what changes it.
+- Translations across all the tools.
 
 ## Run it
 
