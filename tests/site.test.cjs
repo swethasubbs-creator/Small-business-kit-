@@ -13,7 +13,7 @@ const html = read('index.html');
 let JSDOM = null;
 try { ({ JSDOM } = require('jsdom')); } catch (_) { /* optional */ }
 
-const TOOLS = ['get-paid', 'ai-safe-use-kit', 'review-reply-helper'];
+const TOOLS = ['get-paid', 'ai-safe-use-kit', 'review-reply-helper', 'price-it-right'];
 
 test('the page makes no network requests', () => {
   assert.match(html, /connect-src 'none'/);
