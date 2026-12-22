@@ -1,7 +1,7 @@
 /* Offline support: keep a copy of the home page so it opens without a connection.
  * Each tool has its own offline copy. Bump VERSION whenever a file below changes.
  * Part of Small Business Kit. MIT License. */
-const VERSION = 'small-business-kit-v1.0.2';
+const VERSION = 'small-business-kit-v1.0.3';
 const FILES = [
   './',
   './index.html',
@@ -14,6 +14,7 @@ const FILES = [
   './assets/tools/ai-safe-use-kit.svg',
   './assets/tools/review-reply-helper.svg',
   './assets/tools/price-it-right.svg',
+  './assets/tools/shift-planner.svg',
   './manifest.webmanifest',
   './src/app.js',
 ];

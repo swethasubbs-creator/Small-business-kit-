@@ -12,6 +12,7 @@ Free, open source tools for the jobs small businesses put off. No account, no fe
 | [AI Safe-Use Kit](https://github.com/Swethasubbs-creator/ai-safe-use-kit) | Hide private details before pasting into an AI tool, write a one-page AI policy, and check an AI tool before your team uses it. |
 | [Review Reply Helper](https://github.com/Swethasubbs-creator/review-reply-helper) | Specific, human replies to customer reviews, with or without your own AI, plus a fair review request link and QR card. |
 | [Price It Right](https://github.com/Swethasubbs-creator/price-it-right) | Work out a price from your costs, your time, card fees and sales tax, see what you keep, and check break-even and discounts. |
+| [Shift Planner](https://github.com/Swethasubbs-creator/shift-planner) | Your team's weekly schedule with hours and wages as you go, clash and rest checks, and a schedule to paste into your group chat or print. |
 
 This repo is the home page that ties them together. Each tool lives in its own repo and works on its own.
 
